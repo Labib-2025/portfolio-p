@@ -1,0 +1,7 @@
+echo "# portfolio-p" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Labib-2025/portfolio-p.git
+git push -u origin main
